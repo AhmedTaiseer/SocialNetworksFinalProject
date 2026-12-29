@@ -1,0 +1,6 @@
+metric,before,after,improvement
+AUC,0.4994,0.993,0.4936
+accuracy,0.4991,0.9702,0.4711
+precision,0.4991,0.9703,0.4712
+recall,0.4999,0.9701,0.4702
+F1,0.4995,0.9702,0.4707
